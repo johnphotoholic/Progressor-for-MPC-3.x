@@ -2,8 +2,6 @@
 
 Chord progressions from every kind of music, played in time into your other tracks. By yourmind music.
 
-![Progressor's PRESETS page](https://raw.githubusercontent.com/johnphotoholic/Progressor-MPC/v1.1.0/docs/screenshots/progressor.png)
-
 - **2,965 presets in 46 categories**: styles from Pop, Neo Soul and Jazz to Drill, Afrobeats and Techno, and moods such as Hopeful, Sad or Mystery
 - **Three parts at once**: chords, a bass line and a melody or arpeggio, each for its own track
 - **Works with any instrument track**, and with Harmonic Link
