@@ -2,6 +2,8 @@
 
 Chord progressions from every kind of music, played in time into your other tracks. By yourmind music.
 
+![Progressor: famous chord progressions, played into your MPC tracks](docs/screenshots/banner.png)
+
 - **2,965 presets in 46 categories**: styles from Pop, Neo Soul and Jazz to Drill, Afrobeats and Techno, and moods such as Hopeful, Sad or Mystery
 - **Three parts at once**: chords, a bass line and a melody or arpeggio, each for its own track
 - **Works with any instrument track**, and with Harmonic Link
@@ -15,7 +17,7 @@ Progressor is for standalone MPCs with MPC OS 3.10.1 or later. It has been used 
 ## Install
 
 1. On the MPC, open **Preferences > Enhancements (Beta)**. Switch on **Enable Enhancements** and **External Plugin Support**.
-2. Download `Progressor-1.1.0-mpc-sdk.zip` from the [releases](https://github.com/johnphotoholic/Progressor-MPC/releases) and unpack it. It works on every supported MPC.
+2. Download `Progressor-1.1.0-mpc-sdk.zip` from the [releases](https://github.com/johnphotoholic/Progressor-for-MPC-3.x/releases) and unpack it. It works on every supported MPC.
 3. Copy the folder `yourmind music - VST - Progressor` into a folder named `VST2 Plugins` at the top of your MPC's drive. Make `VST2 Plugins` if it is not there. Copy the whole folder, not only what is inside it.
 4. Restart the MPC.
 
@@ -82,11 +84,17 @@ A second Progressor in the same project gets its own ports, named *Progressor 2 
 
 ## The pages
 
+![The PRESETS page](docs/screenshots/progressor.png)
+
 - **PRESETS**: categories on the left, their progressions beside them with the chords written out. Tap one to choose it, then press PLAY. If a preset is playing, it changes to the one you choose. Tap a chord to choose and hear it (while something plays, it is only chosen). ADD CHORD puts that one chord at the end of your song, ADD PRESET all of them. The star keeps a preset in Favourites. SURPRISE picks one from the open category.
 - **SONG**: up to 64 chords. Tap one to select and hear it, then change its length, move it, copy it, remove it or add a deep root. KEY UP and KEY DOWN move the whole song. SAVE PRESET keeps the song in the category My presets.
 - **CHORDS**: every chord that fits the key. Brighter ones are those that songs in the presets most often go to next.
 - **GROOVE**: 18 rhythms, strum and velocity for the chords, 32 bass lines, 27 melodies, swing and human feel.
 - **SETUP**: playing with the pads, following the MPC's Play, the count-in, the three outputs and a short version of the routing steps above.
+
+| SONG | GROOVE |
+| --- | --- |
+| ![The SONG page](docs/screenshots/song.png) | ![The GROOVE page](docs/screenshots/groove.png) |
 
 **Q-Links on PRESETS:** category, preset, key, voicing, octave, added root, sound, volume.
 
@@ -119,7 +127,7 @@ Progressor makes a folder named `Progressor` on your drive:
 | A note hangs | ALL NOTES OFF on the SETUP page |
 | The MPC does not start properly | Take the folder off the drive and restart |
 
-If it still does not work, open an [issue](https://github.com/johnphotoholic/Progressor-MPC/issues) with your MPC model and MPC OS version.
+If it still does not work, open an [issue](https://github.com/johnphotoholic/Progressor-for-MPC-3.x/issues) with your MPC model and MPC OS version.
 
 ## Building
 
